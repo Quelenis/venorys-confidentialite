@@ -137,6 +137,7 @@ a:focus-visible {
   letter-spacing: .22em;
 }
 
+.offer-card .eyebrow { text-transform: none; }
 .offer-card .eyebrow::before { content: none; }
 
 .tagline {
