@@ -1,32 +1,125 @@
 <!doctype html>
 <html lang="fr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vendria – annonce immobilière et estimation par IA</title>
-<style>
-  :root { --fond:#ffffff; --texte:#1c2733; --discret:#5a6675; --accent:#1a3f62; }
-  @media (prefers-color-scheme: dark) {
-    :root { --fond:#12181f; --texte:#e6ebf0; --discret:#9aa7b5; --accent:#7dc4ee; }
-  }
-  body { margin:0; background:var(--fond); color:var(--texte);
-         font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:640px; margin:0 auto; padding:64px 16px; }
-  h1 { font-size:2rem; color:var(--accent); margin:0 0 8px; }
-  p { margin:12px 0; }
-  .discret { color:var(--discret); font-size:.95rem; }
-  a { color:var(--accent); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vendria vous accompagne tout au long de votre projet immobilier : description du bien, annonce, dossier et publication.">
+  <title>Vendria · J’ai un projet immobilier, Vendria m’accompagne</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vendria · J’ai un projet immobilier, Vendria m’accompagne">
+  <meta property="og:description" content="Vendria vous accompagne tout au long de votre projet immobilier : description du bien, annonce, dossier et publication.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Vendria · J’ai un projet immobilier, Vendria m’accompagne">
+  <meta name="twitter:description" content="Vendria vous accompagne tout au long de votre projet immobilier : description du bien, annonce, dossier et publication.">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="180x180" href="favicon-180.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <h1>Vendria</h1>
-  <p>Votre annonce immobilière et une estimation de prix, à partir de quelques photos. Pour les particuliers qui vendent leur bien sans agence.</p>
-  <p>Disponible sur l'App Store pour iPhone et iPad.</p>
-  <p class="discret">
-    <a href="confidentialite">Politique de confidentialité</a> ·
-    Contact : <a href="mailto:contact@vendria.fr">contact@vendria.fr</a>
-  </p>
-</main>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html" aria-label="Vendria — Accueil"><img src="icone-vendria.png" width="44" height="44" alt=""><span>VENDRIA</span></a>
+      <a class="download-link" href="https://apps.apple.com/fr/app/vendria-immobilier/id6817850161">App Store</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">J’ai un projet immobilier</h1>
+        <p class="eyebrow hero-signature">Vendria m’accompagne</p>
+        <p class="tagline">Vendria est votre coach.<br>À vos côtés tout au long de votre projet.</p>
+        <a class="store-badge" href="https://apps.apple.com/fr/app/vendria-immobilier/id6817850161">
+          <img src="app-store-fr.svg" width="158" height="50" alt="Télécharger dans l’App Store">
+        </a>
+        <p class="availability">Pour iPhone et iPad <span aria-hidden="true">·</span> Bientôt sur Android</p>
+      </div>
+      <img class="hero-photo" src="photo-accueil.jpg" width="1536" height="1024" alt="" fetchpriority="high">
+    </section>
+
+    <!-- Référentiel Vendria : ces 5 intitulés et phrases doivent rester identiques à ceux de l'application. Ne pas les modifier sur le site seul. -->
+    <section class="shell steps" aria-labelledby="steps-title">
+      <h2 id="steps-title">Votre parcours avec Vendria</h2>
+      <p class="steps-intro">Votre projet se construit en cinq étapes. À chaque étape, Vendria vous conseille et vous accompagne vers la suivante.</p>
+      <ol class="timeline" role="list">
+        <li><span class="step-number" aria-hidden="true">01</span><h3>Je décris mon bien</h3><p>Vendria vous indique les informations utiles et vous guide pour décrire votre bien.</p></li>
+        <li><span class="step-number" aria-hidden="true">02</span><h3>Je prépare mon annonce</h3><p>Vendria vous conseille et rédige avec vous votre annonce.</p></li>
+        <li><span class="step-number" aria-hidden="true">03</span><h3>Je prépare mon dossier</h3><p>Vendria vous indique les diagnostics et documents à réunir, et vous signale ce qui manque.</p></li>
+        <li><span class="step-number" aria-hidden="true">04</span><h3>Je publie mon annonce</h3><p>Vendria adapte votre annonce à chaque site proposé et vous guide jusqu’à sa mise en ligne.</p></li>
+        <li><span class="step-number" aria-hidden="true">05</span><h3>Je suis ma vente</h3><p>Bientôt disponible.</p></li>
+      </ol>
+    </section>
+
+    <section class="shell offer" aria-label="Tarif">
+      <div class="offer-card">
+        <p class="eyebrow">Mon Projet Découverte</p>
+        <h2 class="offer-title">Sans achat</h2>
+        <ul class="offer-list" role="list">
+          <li>Accéder à l’aperçu de mon annonce</li>
+          <li>1 photo par pièce</li>
+        </ul>
+      </div>
+      <div class="offer-card offer-card-premium">
+        <p class="eyebrow">Mon Projet Complet</p>
+        <h2 class="offer-title">Vendria vous accompagne à chaque étape</h2>
+        <p class="offer-price">19,99&nbsp;€ par projet</p>
+        <p>Un an de conservation à compter de l’achat.</p>
+        <p>9,99&nbsp;€ par année supplémentaire pour le même projet.<br>
+          Sur demande uniquement, sans abonnement ni facturation automatique.</p>
+        <ul class="offer-list" role="list">
+          <li>Préparer mon annonce</li>
+          <li>Jusqu’à 5 photos par pièce</li>
+          <li>Conseils personnalisés</li>
+          <li>Estimation affinée</li>
+          <li>Dossier et publication</li>
+        </ul>
+      </div>
+      <div class="offer-comparison">
+        <h2>Comparer les deux formules</h2>
+        <p class="comparison-subtitle">Je choisis ce qui convient à mon projet</p>
+        <div class="comparison-scroll" tabindex="0" role="region" aria-label="Comparaison des formules">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th scope="col"><span class="visually-hidden">Fonctionnalité</span></th>
+                <th scope="col">Mon Projet Découverte</th>
+                <th scope="col">Mon Projet Complet</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Annonce</th><td>Aperçu de mon annonce</td><td>Annonce complète</td></tr>
+              <tr><th scope="row">Photos</th><td>1 photo par pièce</td><td>Jusqu’à 5 photos par pièce</td></tr>
+              <tr><th scope="row">Conseils personnalisés</th><td></td><td aria-label="Inclus">✓</td></tr>
+              <tr><th scope="row">Estimation affinée</th><td></td><td aria-label="Inclus">✓</td></tr>
+              <tr><th scope="row">Dossier et publication</th><td></td><td aria-label="Inclus">✓</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="offer-detail">Les estimations s’appuient sur les ventes réelles enregistrées près de votre bien, à partir des données publiques DVF.</p>
+      </div>
+    </section>
+    <section class="shell coach" aria-labelledby="coach-title">
+      <h2 id="coach-title">Un accompagnement à chaque étape</h2>
+      <p>Vendria organise votre parcours, vous indique la marche à suivre et vous guide vers la suite.<br>
+      À chaque étape, Vendria vous conseille et anticipe vos questions, pour que votre projet reste simple et serein.<br>
+      Vous restez maître de vos choix.<br>
+      Vendria vous accompagne, aux côtés des professionnels de votre projet.</p>
+      <p class="coach-signature">J’ai un projet immobilier.<br>Vendria m’accompagne.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <nav aria-label="Informations légales">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cgu-cgv.html">CGU / CGV</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mailto:contact@vendria.fr">contact@vendria.fr</a>
+      </nav>
+      <p>© 2026 Vendria</p>
+    </div>
+  </footer>
 </body>
 </html>
