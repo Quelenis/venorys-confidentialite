@@ -339,8 +339,8 @@ a:focus-visible {
 }
 
 /* Marque identique à la signature de l’application. */
-.wordmark { display: inline-flex; align-items: center; gap: 8px; font: 500 1.6rem/1 "Cormorant App", Georgia, serif; letter-spacing: 2px; }
-.wordmark img { display: block; object-fit: contain; }
+.wordmark { display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font: 600 21.6px/1 "Cormorant App", Georgia, serif; letter-spacing: 1.44px; }
+.wordmark img { display: block; object-fit: contain; border-radius: 23%; }
 .steps { text-align: center; }
 .steps-intro { max-width: 48rem; margin: 1rem auto 0; }
 .timeline h3 { font-weight: 500; }
