@@ -1,3 +1,17 @@
+# AGENTS.md – Vendria
+
+Avant toute tâche Vendria, ouvre le dépôt officiel avec son chemin absolu et lis ce fichier.
+- App → ~/Developer/vendria_immobilier
+- Serveur → ~/Developer/vendria_server
+- Site → ~/Developer/venorys-confidentialite
+
+Vérifie la racine avec `git rev-parse --show-toplevel`, puis la branche et le commit, avant de lire ou de modifier quoi que ce soit.
+Pour lire main alors qu'une autre branche est ouverte, utilise `git show main:<chemin>` depuis le dépôt officiel.
+N'utilise un worktree (~/.codex/worktrees/<tâche>/<dépôt>) que s'il a été créé pour la tâche en cours, et supprime-le avec `git worktree remove` dès la fusion ou l'abandon du lot.
+Une seule branche de travail par dépôt en plus de main. Après validation et tests : fusion dans main, push, puis suppression de la branche en local et sur GitHub, sauf si un service Render en dépend.
+Pas de dossier ni de branche d'archive : GitHub conserve l'historique du code.
+Les documents sont dans OneDrive › Vendria (00 à 07, 90 Archives). Les checklists sont dans l'app Rappels (groupe Vendria), pas dans OneDrive.
+
 # Vendria — site local
 
 Ce site et l’app reprennent les mêmes phrases du parcours, des offres et du coach. Ne pas changer une formulation commune dans un seul des deux produits.
