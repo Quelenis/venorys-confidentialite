@@ -15,8 +15,8 @@
 }
 
 @font-face {
-  font-family: "Inter";
-  src: url("fonts/inter.woff2") format("woff2");
+  font-family: "Jost";
+  src: url("fonts/jost.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 600;
   font-display: swap;
@@ -34,7 +34,7 @@
   --gold: #b8975a;
   --line: #ddd3c2;
   --serif: "Cormorant Garamond", Georgia, serif;
-  --sans: "Inter", system-ui, sans-serif;
+  --sans: "Jost", system-ui, sans-serif;
   --radius: 1.25rem;
   --shadow: 0 12px 36px rgb(15 42 68 / 8%);
 }
