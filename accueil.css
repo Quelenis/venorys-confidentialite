@@ -664,7 +664,13 @@ footer nav {
   }
 
   thead th:first-child {
-    display: none;
+    /* Garder « Fonctionnalité » accessible sans occuper une colonne de la grille. */
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 
   thead th {
