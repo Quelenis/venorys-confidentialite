@@ -1,0 +1,672 @@
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fonts/cormorant-garamond-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jost";
+  src: url("fonts/jost.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  --navy: #102e52;
+  --gold: #e9c47d;
+  --serif: "Cormorant Garamond",serif;
+  color: var(--navy);
+  background: #faf8f3;
+  font: 17px/1.5 Jost,sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+.shell {
+  width: min(90%,1170px);
+  margin: auto;
+}
+
+.brand, .footer-inner, footer nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.hero-copy, .coach {
+  background: linear-gradient(128deg,#20466d,#102e52 53%,#091c35);
+  color: white;
+  text-align: center;
+  border-radius: 26px;
+  outline: 1px solid var(--gold);
+  outline-offset: -8px;
+  box-shadow: 0 12px 30px #102e5221;
+}
+
+h1, h2, .coach-signature {
+  font: 600 49px/1.04 var(--serif);
+  text-align: center;
+}
+
+.eyebrow {
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  margin: 17px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.eyebrow:before, .eyebrow:after {
+  content: '';
+  width: 30px;
+  height: 1px;
+  background: currentColor;
+}
+
+.store-badge {
+  display: block;
+  width: 158px;
+  margin: 22px auto 4px;
+}
+
+.store-badge img {
+  display: block;
+}
+
+/* Façade et carte de bienvenue */
+.hero {
+  margin-top: 42px;
+  width: min(94%,1320px);
+  display: grid;
+  align-items: center;
+  grid-template-columns: 56fr 44fr;
+  gap: 3.4%;
+  min-height: 0;
+}
+
+.facade {
+  position: relative;
+  aspect-ratio: 1.366;
+  background: linear-gradient(#130f0a77,transparent 27%,transparent 62%,#0b0705cd),url("assets/facade-vendria.jpg") center 58% /cover;
+  border-radius: 28px;
+  color: white;
+  container-type: inline-size;
+}
+
+.wordmark {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  left: 4.1%;
+  top: 7%;
+  font: 600 5cqw "Cormorant Garamond";
+  gap: 1.5cqw;
+  letter-spacing: .42cqw;
+  text-shadow: 1px 2px 3px #211605;
+}
+
+.wordmark img, .brand img {
+  border-radius: 23%;
+}
+
+.wordmark img {
+  width: 7cqw;
+  height: 7cqw;
+}
+
+.ribbon {
+  position: absolute;
+  bottom: 5%;
+  left: 3%;
+  width: 94%;
+  display: flex;
+  text-align: center;
+  font-size: clamp(10px,3.05cqw,19px);
+}
+
+.ribbon span {
+  width: 20%;
+  position: relative;
+}
+
+.ribbon span:not(:last-child)::after {
+  position: absolute;
+  content: "";
+  top: 4.88cqw;
+  left: calc(50% + 4.86cqw);
+  width: calc(100% - 9.72cqw);
+  height: 1px;
+  background: #d9b97a;
+}
+
+.ribbon svg {
+  margin: 0 auto 1.25cqw;
+  display: block;
+  color: #d9b97a;
+  border: 1.3px solid;
+  border-radius: 50%;
+  width: 9.75cqw;
+  height: 9.75cqw;
+  padding: 1.85cqw;
+  background: #102e5259;
+  stroke-width: 1.3;
+}
+
+.panel {
+  text-align: center;
+}
+
+.hero-copy {
+  padding: clamp(24px,3.4vw,48px) 10px;
+}
+
+h1 {
+  max-width: 7em;
+  margin: auto;
+  font-size: clamp(40px,4.7vw,72px);
+}
+
+.eyebrow {
+  margin-bottom: 0;
+  font-size: clamp(11px,1.1vw,16px);
+  color: #d9b97a;
+}
+
+.tagline {
+  margin: 26px auto 0;
+  font-size: clamp(16px,1.38vw,21px);
+}
+
+.availability {
+  font-size: 14px;
+  color: #48566a;
+}
+
+.panel .store-badge {
+  margin-top: 18px;
+}
+
+@media (max-width: 850px) {
+  .hero {
+    width: min(100%,620px);
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+    gap: 0;
+  }
+
+  .facade {
+    width: 100%;
+    border-radius: 0 0 7vw 7vw;
+  }
+
+  .panel {
+    width: 91%;
+    margin: 30px auto 0;
+  }
+
+  .hero-copy {
+    margin: 0 auto;
+    padding: 24px 8px;
+    border-radius: 22px;
+    outline-offset: -5px;
+  }
+
+  h1 {
+    font-size: clamp(34px,10.6vw,58px);
+  }
+
+  .eyebrow {
+    font-size: clamp(10px,2.7vw,14px);
+    margin-top: 12px;
+    gap: 8px;
+  }
+
+  .eyebrow:before, .eyebrow:after {
+    width: 16px;
+  }
+
+  .tagline {
+    margin-top: 22px;
+  }
+}
+
+/* Parcours */
+.steps, .offer, .offer-comparison, .coach {
+  margin-top: 86px;
+}
+
+.steps-intro, .comparison-subtitle {
+  margin: 16px auto 38px;
+  max-width: 630px;
+  text-align: center;
+  color: #45556b;
+}
+
+.timeline, .offer {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr));
+  gap: 24px;
+  list-style: none;
+}
+
+.timeline {
+  text-align: center;
+  position: relative;
+}
+
+.timeline:before {
+  content: '';
+  position: absolute;
+  top: 31px;
+  height: 1px;
+  left: 10%;
+  width: 80%;
+  background: #c9a15c;
+  z-index: -1;
+}
+
+.step-number {
+  display: grid;
+  place-items: center;
+  margin: auto auto 17px;
+  border-radius: 50%;
+  width: 62px;
+  height: 62px;
+  background: var(--navy);
+  color: var(--gold);
+  outline: 1px solid;
+  outline-offset: -4px;
+}
+
+.step-number svg {
+  width: 29px;
+}
+
+h3 {
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.timeline p, .fine, .offer-detail {
+  color: #48566a;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.offer {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 36px;
+  max-width: 1000px;
+}
+
+.offer>h2, .offer-comparison {
+  grid-column: 1/-1;
+}
+
+/* Cartes des formules */
+.member {
+  container-type: inline-size;
+  position: relative;
+  aspect-ratio: 1.586;
+  border-radius: 3.7% / 5.87%;
+  background: linear-gradient(128deg,#ece0cd,#fffcf6 30%,#f4ebdf 48%,#fffdf9 56%,#e0d1bc);
+  box-shadow: 0 9px 18px #412e1e25;
+  outline: 1px solid white;
+  outline-offset: -5px;
+}
+
+.offer-card-premium .member {
+  color: var(--gold);
+  outline-color: var(--gold);
+  background: linear-gradient(124deg,#091f39,#1c4268 38%,#102d50 52%,#07192f);
+}
+
+.member>* {
+  position: absolute;
+}
+
+.brand {
+  top: 9%;
+  left: 6%;
+  right: 6%;
+  font: 600 4.1cqw var(--serif);
+  letter-spacing: .18em;
+  gap: 2cqw;
+}
+
+.brand img {
+  width: 9cqw;
+}
+
+.brand b {
+  margin-left: auto;
+  background: var(--gold);
+  color: #082444;
+  font: 500 3.4cqw Jost;
+  letter-spacing: 0;
+  border-radius: 99px;
+  padding: 1cqw 2.4cqw;
+}
+
+.member svg {
+  width: 43%;
+  opacity: .085;
+  bottom: 2%;
+  right: 1%;
+}
+
+.formula {
+  left: 6%;
+  bottom: 11%;
+  font: 600 7.2cqw/.98 var(--serif);
+}
+
+.member i {
+  font: 600 14cqw/1 var(--serif);
+  bottom: 10%;
+  right: 7%;
+}
+
+.offer-title {
+  font: 500 22px/1.25 Jost;
+  text-align: left;
+  margin: 28px 0 16px;
+}
+
+.offer-list {
+  list-style: none;
+}
+
+.offer-list li {
+  padding: 5px 0 5px 28px;
+  position: relative;
+}
+
+.offer-list li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  font-weight: 600;
+}
+
+.fine {
+  border-top: 1px solid #ded5c7;
+  margin-top: 18px;
+  padding-top: 15px;
+}
+
+.fine p {
+  margin: 0;
+}
+
+.offer-comparison {
+  margin-top: 44px;
+}
+
+/* Comparatif */
+table {
+  width: 100%;
+  border-spacing: 0;
+  background: white;
+  overflow: hidden;
+  border-radius: 18px;
+  table-layout: fixed;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+td, th {
+  overflow-wrap: anywhere;
+  text-align: left;
+  padding: 15px 20px;
+  font-weight: 400;
+  border-bottom: 1px solid #eee8dd;
+}
+
+th {
+  font-weight: 500;
+}
+
+th:first-child {
+  width: 25%;
+}
+
+thead {
+  background: #eee5d6;
+  font-size: 19px;
+}
+
+thead th:last-child {
+  background: var(--navy);
+  color: var(--gold);
+}
+
+.offer-detail {
+  font-size: 15px;
+  margin-top: 18px;
+}
+
+.coach {
+  padding: 58px 25px;
+  box-shadow: none;
+}
+
+.coach p {
+  max-width: 720px;
+  margin: 22px auto;
+}
+
+.coach-signature {
+  color: var(--gold);
+  font-size: 29px;
+}
+
+.coach p:last-child {
+  margin-bottom: 0;
+}
+
+.footer-inner {
+  justify-content: space-between;
+  font-size: 15px;
+  padding: 44px 0;
+}
+
+@media (max-width: 950px) {
+  .footer-inner, footer nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .timeline {
+    gap: 12px;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+
+  .shell:not(.hero) {
+    width: 91%;
+  }
+
+  .steps, .offer, .coach {
+    margin-top: 52px;
+  }
+
+  .coach .store-badge {
+    margin-top: 16px;
+  }
+
+  h2 {
+    font-size: 35px;
+    text-wrap: balance;
+  }
+
+  .steps-intro, .comparison-subtitle {
+    margin: 12px auto 26px;
+  }
+
+  .timeline {
+    display: block;
+    text-align: left;
+  }
+
+  .timeline:before {
+    left: 25px;
+    top: 15px;
+    bottom: 60px;
+    width: 1px;
+    height: auto;
+  }
+
+  .timeline li {
+    position: relative;
+    padding-left: 68px;
+    margin-bottom: 24px;
+  }
+
+  .timeline p {
+    margin-top: 4px;
+  }
+
+  .step-number {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 51px;
+    height: 51px;
+  }
+
+  .step-number svg {
+    width: 24px;
+  }
+
+  .offer {
+    display: block;
+  }
+
+  .member {
+    margin-top: 25px;
+  }
+
+  .offer-title {
+    margin: 20px 0 10px;
+    font-size: 20px;
+  }
+
+  .fine {
+    font-size: 15px;
+  }
+
+  .offer-card-premium {
+    margin-top: 36px;
+  }
+
+  table, tbody {
+    display: block;
+  }
+
+  tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  th:first-child {
+    width: auto;
+  }
+
+  thead {
+    display: block;
+    font-size: 16px;
+  }
+
+  thead th:first-child {
+    display: none;
+  }
+
+  thead th {
+    text-align: center;
+    text-wrap: balance;
+  }
+
+  tbody th {
+    grid-column: span 2;
+    background: #f1ece3;
+    text-align: center;
+  }
+
+  th, td {
+    font-size: 15px;
+    padding: 10px 9px;
+    text-align: center;
+    line-height: 1.35;
+  }
+
+  td+td {
+    border-left: 1px solid #eee8dd;
+  }
+
+  .coach {
+    padding: 36px 22px;
+  }
+
+  .coach h2 {
+    font-size: 31px;
+  }
+
+  .coach-signature {
+    font-size: 24px;
+  }
+
+  .footer-inner {
+    padding: 30px 0;
+    flex-direction: column;
+  }
+
+  footer nav {
+    gap: 10px 18px;
+  }
+}
