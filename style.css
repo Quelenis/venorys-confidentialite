@@ -391,6 +391,11 @@ a:focus-visible {
     backdrop-filter: blur(10px);
   }
 
+  /* Le bandeau ne doit pas recouvrir un lien atteint avec Maj + Tab. */
+  body:has(main :focus-visible, footer :focus-visible) .site-header {
+    position: static;
+  }
+
   .download-link {
     min-height: 2.9rem;
     padding-inline: 1.25rem;

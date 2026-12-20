@@ -73,6 +73,7 @@ a:focus-visible {
 }
 
 h1, h2, .coach-signature {
+  overflow-wrap: anywhere;
   font: 600 49px/1.04 var(--serif);
   text-align: center;
 }
@@ -156,6 +157,8 @@ h1, h2, .coach-signature {
 }
 
 .ribbon span {
+  hyphens: auto;
+  overflow-wrap: anywhere;
   width: 20%;
   position: relative;
 }
@@ -337,7 +340,14 @@ h3 {
 }
 
 /* Cartes des formules */
+.offer-card {
+  container-type: inline-size;
+}
+
 .member {
+  display: flex;
+  flex-direction: column;
+  font-size: 4cqw;
   container-type: inline-size;
   position: relative;
   aspect-ratio: 1.586;
@@ -398,6 +408,29 @@ h3 {
   font: 600 14cqw/1 var(--serif);
   bottom: 10%;
   right: 7%;
+}
+
+/* Quand le texte agrandi dépasse la place prévue, laisser grandir la carte. */
+@container (width < 21em) {
+  .member .brand, .member .formula {
+    position: static;
+    margin-inline: 6%;
+    overflow-wrap: anywhere;
+  }
+
+  .member .brand {
+    flex-wrap: wrap;
+    margin-block: 6%;
+  }
+
+  .member .formula {
+    margin-top: auto;
+    margin-bottom: 7%;
+  }
+
+  .member i {
+    display: none;
+  }
 }
 
 .offer-title {
@@ -504,6 +537,10 @@ thead th:last-child {
   margin-bottom: 0;
 }
 
+footer nav {
+  flex-wrap: wrap;
+}
+
 .footer-inner {
   justify-content: space-between;
   font-size: 15px;
@@ -511,8 +548,11 @@ thead th:last-child {
 }
 
 @media (max-width: 950px) {
-  .footer-inner, footer nav {
+  .footer-inner {
     flex-wrap: wrap;
+  }
+
+  .footer-inner, footer nav {
     justify-content: center;
     gap: 14px;
   }
@@ -588,7 +628,7 @@ thead th:last-child {
     display: block;
   }
 
-  .member {
+  .offer-card {
     margin-top: 25px;
   }
 
