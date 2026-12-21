@@ -146,6 +146,17 @@ h1, h2, .coach-signature {
   height: 7cqw;
 }
 
+.download-link {
+  position: absolute;
+  top: 7%;
+  right: 4.1%;
+  background: var(--navy);
+  border: 1px solid var(--gold);
+  border-radius: 99px;
+  padding: .35em 1em;
+  font-size: clamp(14px, 3cqw, 18px);
+}
+
 .ribbon {
   position: absolute;
   bottom: 5%;
@@ -399,6 +410,7 @@ h3 {
 }
 
 .formula {
+  text-transform: uppercase;
   left: 6%;
   bottom: 11%;
   font: 600 7.2cqw/.98 var(--serif);
