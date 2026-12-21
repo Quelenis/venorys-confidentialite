@@ -504,11 +504,17 @@ table {
 }
 
 .visually-hidden {
+  white-space: nowrap;
   position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
+}
+
+/* Le tiret ne doit pas faire partie du texte lu ou sélectionné. */
+.comparison-dash::before {
+  content: "—";
 }
 
 td, th {
