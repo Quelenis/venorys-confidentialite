@@ -97,12 +97,15 @@ h1, h2, .coach-signature {
 
 .store-badge {
   display: block;
-  width: 158px;
+  width: min(158px, 100%);
   margin: 22px auto 4px;
 }
 
 .store-badge img {
   display: block;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 158 / 50;
 }
 
 /* Façade et carte de bienvenue */
@@ -118,6 +121,10 @@ h1, h2, .coach-signature {
 
 .facade {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
   aspect-ratio: 1.366;
   background: linear-gradient(#130f0a77,transparent 27%,transparent 62%,#0b0705cd),url("assets/facade-vendria.jpg") center 58% /cover;
   border-radius: 28px;
@@ -125,12 +132,19 @@ h1, h2, .coach-signature {
   container-type: inline-size;
 }
 
+/* Les marges verticales reprennent 7 % et 5 % de la hauteur de la façade. */
+.facade-header {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: calc(7% / 1.366) 4.1% 0;
+}
+
 .wordmark {
+  position: relative;
   display: flex;
   align-items: center;
-  position: absolute;
-  left: 4.1%;
-  top: 7%;
   font: 600 5cqw "Cormorant Garamond";
   gap: 1.5cqw;
   letter-spacing: .42cqw;
@@ -147,9 +161,8 @@ h1, h2, .coach-signature {
 }
 
 .download-link {
-  position: absolute;
-  top: 7%;
-  right: 4.1%;
+  position: relative;
+  margin-left: auto;
   background: var(--navy);
   border: 1px solid var(--gold);
   border-radius: 99px;
@@ -158,9 +171,8 @@ h1, h2, .coach-signature {
 }
 
 .ribbon {
-  position: absolute;
-  bottom: 5%;
-  left: 3%;
+  position: relative;
+  margin: 0 3% calc(5% / 1.366);
   width: 94%;
   display: flex;
   text-align: center;
