@@ -1,0 +1,4 @@
+exclude:
+  - AGENTS.md
+  - README.md
+  - docs/cm2c-2026-11-11.md
