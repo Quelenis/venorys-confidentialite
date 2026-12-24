@@ -19,7 +19,7 @@ Ce site et l’app reprennent les mêmes phrases du parcours, des offres et du c
 En interne, Vendria = le parcours ; le coach = la manière dont Vendria accompagne, pas un service distinct.
 Côté client, un seul personnage : « Vendria est votre coach ». Jamais « votre coach » comme sujet séparé.
 
-Parcours commun : Je décris mon bien · Je prépare mon annonce · Je prépare mon dossier · Je publie mon annonce · Je suis ma vente.
+Parcours commun : Je décris mon bien · Je prépare mon annonce · Je prépare mon dossier · Je publie mon annonce · Je suis mon projet.
 Sous-titre de Mon projet complet : « Tout votre projet, accompagné », en italique.
 
 Le logo officiel est le V or et or rose sur fond bleu nuit, validé le 23/12/2026. Utilise les fichiers "Vendria - nouveau logo" de 03 Identité visuelle/Logos. L'ancien logo, dont "Vendria - icone officielle 1024.png", ne sert plus.
