@@ -40,4 +40,6 @@ Sous-titre de Mon projet complet : « Tout votre projet, accompagné », en ital
 Le logo officiel est le V or et or rose sur fond bleu nuit, validé le 23/12/2026. Utilise les fichiers "Vendria - nouveau logo" de 03 Identité visuelle/Logos. L'ancien logo, dont "Vendria - icone officielle 1024.png", ne sert plus.
 
 Le logo reprend l’icône carrée bleu nuit de l’application, aux coins arrondis, suivie de VENDRIA en bleu nuit sur fond clair et en blanc sur fond foncé. Utiliser les ressources d’origine de l’application.
-Ce lot reste local : aucun push, publication, déploiement ou envoi à Apple. Les mentions CM2C ont été intégrées localement le 11 novembre 2026 après vérification de la convention, de l’attestation et du secteur B01. Cette intégration ne vaut pas validation complète des CGU/CGV ni autorisation de publication.
+Site vendria.fr : préparer et tester les changements sur le Mac. Ne jamais mettre en ligne sans l'accord de l'utilisateur pour cette publication. Un ancien accord ne compte pas.
+
+Les mentions CM2C ont été intégrées localement le 11 novembre 2026 après vérification de la convention, de l’attestation et du secteur B01. Cette intégration ne vaut pas validation complète des CGU/CGV ni autorisation de publication.
