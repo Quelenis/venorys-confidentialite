@@ -6,13 +6,14 @@ venorys_server, Ohio : relais temporaire des versions 1.4 uniquement.
 Avant toute vérification ou intervention, confirmer le nom du service, sa région et son domaine. En cas de doute, s'arrêter.
 
 Rappels · Sécurité
-Avant toute modification, lire et garder en mémoire les titres et les notes de la liste concernée.
-Vérifier le groupe, la liste, le titre du rappel et le champ ciblé avant chaque écriture.
-Après toute erreur, reprendre une image de l'écran et relire les informations d'accessibilité avant de décider de continuer. Ne jamais répéter une action sans vérifier son résultat.
-Si l'écran et les informations lues ne correspondent pas ou si un doute subsiste, s'arrêter sans écrire et prévenir l'utilisateur.
+Utiliser EventKit en arrière-plan par défaut, sans interrompre l'utilisateur, et seulement dans les huit listes Vendria.
+Avant toute modification, lire et garder en mémoire tous les titres et toutes les notes de la liste concernée.
+Vérifier l'identifiant de la liste, le titre du rappel et le champ ciblé avant chaque écriture.
 Modifier un seul rappel à la fois et relire chaque modification avant de passer à la suivante.
-À la fin, rouvrir Rappels et comparer tous les titres et toutes les notes avec la lecture initiale.
-Signaler immédiatement toute modification imprévue.
+Après toute erreur, vérifier le résultat avant de répéter une action. Avec l'écran, reprendre une image et relire les informations d'accessibilité.
+Si un doute subsiste, s'arrêter sans écrire et prévenir l'utilisateur. Ne jamais supprimer un rappel sans son accord.
+Section, drapeau et ordre : si EventKit ne peut pas les régler, dire à l'utilisateur quel rappel déplacer et où.
+À la fin, comparer tous les titres et toutes les notes avec la lecture initiale et signaler immédiatement toute modification imprévue.
 
 Avant toute tâche Vendria, ouvre le dépôt officiel avec son chemin absolu et lis ce fichier.
 - App → ~/Developer/vendria_immobilier
